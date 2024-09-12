@@ -8,6 +8,7 @@
 
 ## Literals
 Literal values specify a set value.
+
 There are 6 "keyword" literals:
 - `null`
 - `true`
@@ -15,13 +16,15 @@ There are 6 "keyword" literals:
 - `inf` (`number`, positive infinity)
 - `-inf` (`number`, negative infinity)
 - `nan` (`number`, NaN)
-  5 numeric literals, specified using regex here:
+
+5 numeric literals, specified using regex here:
 - `-?\d+`, decimal `integer`
 - `-?\d+\.\d*`, `number`
 - `0x[A-Fa-f\d]+`, hexadecimal `integer`
 - `0o[0-7]+`, octal `integer`
 - `0b[01]+`, binary `integer`
-  and string literals:
+
+and string literals:
 - `"([^"\\]|\\.)*"`
 
 ## Identifiers
