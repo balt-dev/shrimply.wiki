@@ -33,7 +33,7 @@ Identifiers specify a path to a variable:
 <name> [:: <name> :: <name> ...]
 ```
 
-Identifiers may start with any of `[A-Za-z_]`, and successive characters may be any of `[A-Za-z0-9_]`.
+Names may start with any of `[A-Za-z_]`, and successive characters may be any of `[A-Za-z0-9_]`.
 
 If an identifier is a lone `name`, then the runtime will look in the current variable scope for a variable of that name.
 
