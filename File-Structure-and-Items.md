@@ -5,6 +5,8 @@ These programs can have 3 kinds of top-level items:
 - functions e.g. `fn main(args) {}`
 - global declarations e.g. `:= x 5;`
 
+Files always implicitly have [[The Standard Library]] imported under the module `std`.
+
 ## Module imports
 
 Module imports are resolved as follows:
