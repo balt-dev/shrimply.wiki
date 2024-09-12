@@ -1,11 +1,3 @@
-## Table of Contents
-- [Literals](#literals)
-- [Identifiers](#identifiers)
-- [Lists](#lists)
-- [Maps](#maps)
-- [Operators](#operators)
-- [Function Calls](#function-calls)
-
 ## Literals
 Literal values specify a set value.
 
