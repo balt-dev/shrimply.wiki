@@ -13,13 +13,17 @@ Module imports are resolved as follows:
 3. On the last item, find a file with the extension `.spl`, and import that as a module
 
 For example, say we have a `use parent::child::grandchild;`.
+
 The interpreter would search like this:
 1. Search current directory for folders called `parent`
 2. Search that directory for folders called `child`
 3. Search that directory for files called `grandchild.spl`
 4. Items in `grandchild.spl` are accessible under the namespace `grandchild`
 
-Another example, say we have a `use foreign::util;`, where `foreign` isn't in the current directory, but another directory in `SHRIMPLY_MOD_PATHS="/shrimply/mod;"`.
+Another example:
+
+Say we have a `use foreign::util;`, where `foreign` isn't in the current directory, but another directory in `SHRIMPLY_MOD_PATHS="/shrimply/mod;"`.
+
 The interpreter would search like this:
 1. Search current directory for folders called `foreign` - not found!
 2. Check if a directory called `/shrimply/mod/foreign`
@@ -33,6 +37,7 @@ What's not fine is a dependency cycle - i.e, having two files depend on each oth
 ## Functions
 
 Functions are notated with the `fn` keyword, then an identifier, then a list of arguments, and finally, a statement.
+
 For example:
 ```
 fn example(one, two, three) { return one; }
