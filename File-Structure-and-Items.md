@@ -16,7 +16,7 @@ For example, say we have a `use parent::child::grandchild;`.
 
 The interpreter would search like this:
 1. Search current directory for folders called `parent`
-2. Search that directory for folders called `child`
+2. Search that directory for a folder called `child`
 3. Search that directory for files called `grandchild.spl`
 4. Items in `grandchild.spl` are accessible under the namespace `grandchild`
 
