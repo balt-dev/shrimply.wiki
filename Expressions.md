@@ -52,7 +52,7 @@ To eliminate the need for operator precedence, operators are given in [Polish No
 
 For example, `5 * 3 + 7` would be `+ * 5 3 7`, while `5 * (3 + 7)` would be `* 5 + 3 7`.
 
-A table of operators is below. Any argument types with `*` after them are _strict_, and will not be coerced to. See the page on [[Values|#coercion]] for more details.
+A table of operators is below. Any argument types with `*` after them are _strict_, and will not be coerced to. See the page on [[Values]] for more details.
 
 | Symbol               | Argument Types                           | Return    | Description                                                                                                                    |
 |----------------------|------------------------------------------|-----------|--------------------------------------------------------------------------------------------------------------------------------|
