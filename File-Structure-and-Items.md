@@ -74,4 +74,4 @@ For example, calling `shrimply printargs.spl one two three` would return `["prin
 
 ## Globals
 
-Globals are ran before the `main()` function, and are declared with the usual variable declaration statement. See the [[Statements|wiki/Statements]] page for more details.
+Globals are ran before the `main()` function, and are declared with the usual variable declaration statement. See the [[Statements]] page for more details.
