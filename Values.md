@@ -89,8 +89,6 @@ Lists store a collection of values, and are copied shallow.
 
 Lists are only considered equal if they're referencing the same collection under the hood.
 
-**Important:** Letting a list that references itself, even indirectly, go out of scope will cause a memory leak.
-
 For example, in this program:
 
 ```
@@ -100,6 +98,7 @@ For example, in this program:
 
 `a` is not considered to be `==` to `b`, as they are distinct lists.
 
+**Important:** Letting a list that references itself, even indirectly, go out of scope will cause a memory leak.
 
 ### Coercion
 
