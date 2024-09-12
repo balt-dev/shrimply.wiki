@@ -1,1 +1,1 @@
-imma be real it's 2 am i'll write this probably tomorrow
+Welcome to the Simply wiki! Check out topics on the right.
