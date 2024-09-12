@@ -19,7 +19,7 @@ The interpreter would search like this:
 3. Search that directory for files called `grandchild.spl`
 4. Items in `grandchild.spl` are accessible under the namespace `grandchild`
 
-Another example, say we have a `use foreign::util;`, where `foreign` isn't in the current directory, but another directory in `SHRIMPLY_MOD_PATHS="/shrimply/mod"`.
+Another example, say we have a `use foreign::util;`, where `foreign` isn't in the current directory, but another directory in `SHRIMPLY_MOD_PATHS="/shrimply/mod;"`.
 The interpreter would search like this:
 1. Search current directory for folders called `foreign` - not found!
 2. Check if a directory called `/shrimply/mod/foreign`
