@@ -89,6 +89,8 @@ Lists store a collection of values, and are copied shallow.
 
 Lists are only considered equal if they're referencing the same collection under the hood.
 
+**Important:** Letting a list that references itself, even indirectly, go out of scope will cause a memory leak.
+
 For example, in this program:
 
 ```
@@ -112,6 +114,7 @@ Maps store a mapping of strings to values, and are copied shallow, like lists.
 
 Maps follow the same equality rules as lists.
 
+**Important:** Letting a map that references itself, even indirectly, go out of scope will cause a memory leak.
 
 ### Coercion
 
