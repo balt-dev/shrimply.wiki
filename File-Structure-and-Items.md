@@ -48,7 +48,10 @@ When calling a function, arguments not specified are initialized to `null`, and 
 The true amount of arguments passed is available in the variable `__ARGC` within function bodies.
 
 A function body may be any valid statement - it doesn't have to be a block! For example, this is valid:
-`fn count() return __ARGC;`
+
+```
+fn count() return __ARGC;
+```
 
 All defined functions are accessible everywhere in the file.
 
