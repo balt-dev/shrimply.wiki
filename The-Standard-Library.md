@@ -1,21 +1,21 @@
-## `std`
+# `std`
 
-### `std::print(value)`
+## `std::print(value)`
 Takes one `string` and prints it to standard output.
 
-### `std::println(value)`
+## `std::println(value)`
 Takes one `string` and prints it to standard output with a trailing newline.
 
-### `std::input(type)`
+## `std::input(type)`
 Takes a `string` that may be either `number`, `string`, `integer`, or `boolean`, and gets a value from standard input with that type.
 
-### `std::typeof(value)`
+## `std::typeof(value)`
 Takes one value of any type, and returns its type as a `string`.
 
-### `std::crash(message)`
+## `std::crash(message)`
 Takes a `string`, and crashes with the string as the reason. Crashing can be recovered from with `try ... recover` statements.
 
-### `std::length(collection)`
+## `std::length(collection)`
 Takes a `string`, `list`, or `map`, and returns its length.
 
 ## `std::list`
