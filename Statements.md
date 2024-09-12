@@ -1,12 +1,3 @@
-There are 9 different kinds of statements:
-- [Blocks](#blocks),
-- [Expression Statements](#expression-statements),
-- [If/Else](#ifelse),
-- [Try/Recover](#tryrecover),
-- [Loop, Break, and Continue](#loop),
-- [Declarations](#declarations),
-- and [Return](#return).
-
 ## Blocks
 Blocks are notated between braces `{}`, and start a new variable scope.
 
@@ -21,7 +12,7 @@ y; /* runtime error: could not find variable "y" in scope
 ```
 
 ## Expression Statements
-[[Expressions|wiki/Expressions]] can be used as statements, followed by a semicolon.
+[[Expressions]] can be used as statements, followed by a semicolon.
 ```
 + 5 5; /* calculates 10, then discards */
 ```
