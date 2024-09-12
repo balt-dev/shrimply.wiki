@@ -8,7 +8,7 @@ and once the block ends, variables declared within will be inaccessible.
 {
     := y 3; /* y is 3, for now */
 }
-y; /* runtime error: could not find variable "y" in scope
+y; /* runtime error: could not find variable "y" in scope */
 ```
 
 ## Expression Statements
