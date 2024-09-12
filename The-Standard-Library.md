@@ -1,16 +1,16 @@
 # `std`
 
 ## `std::print(value)`
-Takes one `string` and prints it to standard output.
+Takes a `string` and prints it to standard output.
 
 ## `std::println(value)`
-Takes one `string` and prints it to standard output with a trailing newline.
+Takes a `string` and prints it to standard output with a trailing newline.
 
 ## `std::input(type)`
 Takes a `string` that may be either `number`, `string`, `integer`, or `boolean`, and gets a value from standard input with that type.
 
 ## `std::typeof(value)`
-Takes one value of any type, and returns its type as a `string`.
+Takes a value of any type, and returns its type as a `string`.
 
 ## `std::crash(message)`
 Takes a `string`, and crashes with the string as the reason. Crashing can be recovered from with `try ... recover` statements.
@@ -96,7 +96,7 @@ Takes a `number` and returns the closest integral `number` less than or equal to
 Takes a `number` and returns the nearest `integer`.
 
 ### `std::math::rand(seed = null)`
-Takes a random `number` from `0.0` to `1.0`, exclusive. A seed can be optionally given as an `integer` to seed the randomness, or `null` can be explicitly passed to reset the seed.
+Returns a random `number` from `0.0` to `1.0`, exclusive. A seed can be optionally given as an `integer` to seed the randomness, or `null` can be explicitly passed to reset the seed.
 
 ### `std::math::parse(string)`
 Takes a `string` and returns it parsed as a `number`. Crashes if the string can't be parsed.
