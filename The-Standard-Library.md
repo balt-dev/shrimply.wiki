@@ -95,7 +95,7 @@ Takes a `number` and returns the closest integral `number` less than or equal to
 ### `std::math::as_int(value)`
 Takes a `number` and returns the nearest `integer`.
 
-### `std::math::rand(seed = null)`
+### `std::math::rand(seed?)`
 Returns a random `number` from `0.0` to `1.0`, exclusive. A seed can be optionally given as an `integer` to seed the randomness, or `null` can be explicitly passed to reset the seed.
 
 ### `std::math::parse(string)`
