@@ -59,7 +59,7 @@ For example, `5 * 3 + 7` would be `+ * 5 3 7`, while `5 * (3 + 7)` would be `* 5
 
 A table of operators is below. Any argument types with `*` after them are _strict_, and will not be coerced to. See the page on [[value coercion|wiki/Coercion]] for more details.
 
-| Symbol               | Arguments                                | Return    | Description                                                                                                                    |
+| Symbol               | Argument Types                           | Return    | Description                                                                                                                    |
 |----------------------|------------------------------------------|-----------|--------------------------------------------------------------------------------------------------------------------------------|
 | `.`                  | `list` `integer`                         | `any`     | Accesses the value at the given index, `crash`ing if out of bounds.                                                            |
 | `.`                  | `map` `string`                           | `any`     | Accesses the value in the given key, `crash`ing if it doesn't exist.                                                           |
