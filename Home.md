@@ -1,1 +1,0 @@
-Welcome to the wiki for shrimply! See the pages on the right for what you need to know.
