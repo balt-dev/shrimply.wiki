@@ -74,7 +74,7 @@ Strings store an immutable collection of nonzero bytes.
 |-------------|-----------------------------------------|
 | `null`      | `"null"`                                | 
 | `boolean`   | "true" if `true`, else "false"          |
-| `integer`   | Lexicographic representation            |
+| `integer`   | Lexicographic representation of integer |
 | `number`    | Lexicographic representation of number  |
 | `string`    | Unchanged                               |
 | `list`      | `[value, value, ...]` *                 |
