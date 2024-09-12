@@ -126,3 +126,10 @@ Maps follow the same equality rules as lists.
 Values with type `extern` represent external data given to you by a foreign library (i.e. `std`).
 
 This value type currently goes unused.
+
+### Coercion
+
+| Source Type | Coercion      |
+|-------------|---------------|
+| `extern`    | Unchanged     |
+| `any`       | Cannot coerce |
