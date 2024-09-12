@@ -3,9 +3,9 @@ There are 9 different kinds of statements:
 - [Expression Statements](#expression-statements),
 - [If/Else](#ifelse),
 - [Try/Recover](#tryrecover),
-- [Loop](#loop),
+- [Loop, Break, and Continue](#loop),
 - [Declarations](#declarations),
-- [Break, Continue, and Return](#break-continue-and-return).
+- and [Return](#return).
 
 ## Blocks
 Blocks are notated between braces `{}`, and start a new variable scope.
@@ -27,7 +27,7 @@ y; /* runtime error: could not find variable "y" in scope
 ```
 
 ## If/Else
-Branching control flow is given through `if` statements, like follows:
+Branching control flow is given through `if` statements:
 ```
 if <predicate> <statement> [else <statement>]
 ```
@@ -37,4 +37,45 @@ Chaining if statements is completely valid, as else blocks can have if statement
 if false return 5; else if false { return 3; } else return 0;
 ```
 
+## Try/Recover
+Error handling is given through `try` statements:
+```
+try <statement> [recover <identifier> <statement>]
+```
+For example:
+```
+try / 1 0;
+recover err $std::print(err);
+```
+If the code within the first statement crashes and the recover part of the statement exists, 
+the error message will be bound to the given variable and the recover statement will be run.
 
+## Loop
+The `loop` statement starts an infinite loop:
+```
+loop <statement>
+```
+The given statement will continually run until a `break;` statement is encountered, and will immediately jump to the beginning again if a `continue;` statement is encountered.
+
+For example:
+```
+:= i 1;
+loop {
+    $std::print(i);
+    if >= i 10 break;
+    = i + i 1;
+}
+```
+
+## Declarations
+Variables can be declared by using the `:=` operator, then an identifier, and finally an expression to assign it.
+```
+:= <identifier> <expression>;
+```
+
+## Return
+Return statements exit from the current function with an optional value.
+```
+return [expression];
+```
+If `expression` is not supplied, the function will return `null`.
